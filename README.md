@@ -5,6 +5,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](scripts/rent_guard.py)
 
+
+```bash
+# Install as an Agent Skill (Claude Code / Codex / Cursor / Antigravity / OpenClaw)
+npx skills add Tomsabay/rent-contract-guard
+```
 零依赖纯 Python 标准库编写的中国租房合同风险静态体检工具与跨平台 Agent `SKILL.md`（支持 Claude Code / Codex / Cursor / OpenClaw）。无需上传合同隐私到第三方云端，20ms 自动排查 **15 类高频租房霸王条款**，逐条附带《中华人民共和国民法典》条文依据与可直接发给房东/中介的「修改条款话术」。
 
 ## 快速使用
